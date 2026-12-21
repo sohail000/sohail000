@@ -15,9 +15,28 @@
 
 **AI/ML Engineer · B.Tech, IIT (ISM) Dhanbad**
 
-I build ML systems at work, and this is what I build on my own time.
-
 [Hugging Face](https://huggingface.co/2013khansohail) · [LinkedIn](https://www.linkedin.com/in/sohail-khan2/) · [Email](mailto:2013khansohail@gmail.com)
+
+## At work
+
+I design, build and ship ML and GenAI systems end to end, from preparing data and fine-tuning models to calibrating predictions, building agents and deploying on Azure and AWS.
+
+<p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/still/capabilities-mobile-light.svg">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/still/capabilities-mobile.svg">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="assets/still/capabilities-light.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/still/capabilities.svg">
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/capabilities-mobile-light.svg">
+  <source media="(max-width: 600px)" srcset="assets/capabilities-mobile.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/capabilities-light.svg">
+  <img width="100%" alt="A web of the areas I work across, joined where they meet in my work. Agents: LangGraph, AutoGen, CrewAI; LLM apps: Prompt engineering, text-to-SQL, Azure OpenAI, AWS Bedrock, Claude, LangChain; NLP and conversation: spaCy, NLTK, TextBlob, Dialogflow; Data and backend: Python, C/C++, Java, FastAPI, PostgreSQL, MySQL, MongoDB, DynamoDB, Cosmos DB, GraphQL, stream processing; Retrieval and ranking: Cross-encoders, rerankers, Azure AI Search, LlamaIndex; Classification and calibration: Transformers, fine-tuning, calibration, scikit-learn; Computer vision: YOLO, OpenCV; Cloud and deployment: AWS (Lambda, API Gateway, ECS, EC2), Azure (OpenAI, AI Search, AI Vision, Blob), serverless, Docker." src="assets/capabilities.svg">
+</picture>
+</p>
+
+The areas I work across. A thread joins two areas when they meet in the systems I build.
+
+Everything below is what I build on my own time.
 
 ## Cartographer
 
@@ -149,25 +168,6 @@ In [Crawl](https://github.com/sohail000/Crawl-ML-SelfLearnRace), I gave Spindle 
 </picture>
 </a>
 </p>
-
-## At work
-
-I design, build and ship ML and GenAI systems end to end, from preparing data and fine-tuning models to calibrating predictions, building agents and deploying on Azure and AWS.
-
-<p>
-<picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/still/capabilities-mobile-light.svg">
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/still/capabilities-mobile.svg">
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="assets/still/capabilities-light.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/still/capabilities.svg">
-  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/capabilities-mobile-light.svg">
-  <source media="(max-width: 600px)" srcset="assets/capabilities-mobile.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/capabilities-light.svg">
-  <img width="100%" alt="A web of the areas I work across, joined where they meet in my work. Agents: LangGraph, AutoGen, CrewAI; LLM apps: Prompt engineering, text-to-SQL, Azure OpenAI, AWS Bedrock, Claude, LangChain; NLP and conversation: spaCy, NLTK, TextBlob, Dialogflow; Data and backend: Python, C/C++, Java, FastAPI, PostgreSQL, MySQL, MongoDB, DynamoDB, Cosmos DB, GraphQL, stream processing; Retrieval and ranking: Cross-encoders, rerankers, Azure AI Search, LlamaIndex; Classification and calibration: Transformers, fine-tuning, calibration, scikit-learn; Computer vision: YOLO, OpenCV; Cloud and deployment: AWS (Lambda, API Gateway, ECS, EC2), Azure (OpenAI, AI Search, AI Vision, Blob), serverless, Docker." src="assets/capabilities.svg">
-</picture>
-</p>
-
-The areas I work across. A thread joins two areas when they meet in the systems I build.
 
 ## Credentials earned
 
