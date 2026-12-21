@@ -8,18 +8,16 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/name-web-mobile-light.svg">
   <source media="(max-width: 600px)" srcset="assets/name-web-mobile.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/name-web-light.svg">
-  <img width="100%" alt="My name, Sohail Khan, read by distilgpt2. The strongest attention connections between the four tokens are emerald." src="assets/name-web.svg">
+  <img width="100%" alt="Sohail Khan, AI/ML engineer, IIT (ISM) Dhanbad. My name as distilgpt2 reads it: S, oh, ail and Khan joined by its attention threads, with the strongest in emerald. Spindle, the spider from Crawl, walks across it." src="assets/name-web.svg">
 </picture>
 </a>
 </p>
 
-**AI/ML Engineer · B.Tech, IIT (ISM) Dhanbad**
-
-[Hugging Face](https://huggingface.co/2013khansohail) · [LinkedIn](https://www.linkedin.com/in/sohail-khan2/) · [Email](mailto:2013khansohail@gmail.com)
-
-## At work
-
-I design, build and ship ML and GenAI systems end to end, from preparing data and fine-tuning models to calibrating predictions, building agents and deploying on Azure and AWS.
+<p>
+<a href="https://huggingface.co/2013khansohail"><picture><source media="(prefers-color-scheme: light)" srcset="assets/link-huggingface-light.svg"><img height="24" alt="Hugging Face" src="assets/link-huggingface.svg"></picture></a>&nbsp;
+<a href="https://www.linkedin.com/in/sohail-khan2/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/link-linkedin-light.svg"><img height="24" alt="LinkedIn" src="assets/link-linkedin.svg"></picture></a>&nbsp;
+<a href="mailto:2013khansohail@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/link-email-light.svg"><img height="24" alt="Email" src="assets/link-email.svg"></picture></a>
+</p>
 
 <p>
 <picture>
@@ -30,19 +28,11 @@ I design, build and ship ML and GenAI systems end to end, from preparing data an
   <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/capabilities-mobile-light.svg">
   <source media="(max-width: 600px)" srcset="assets/capabilities-mobile.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/capabilities-light.svg">
-  <img width="100%" alt="A web of the areas I work across, joined where they meet in my work. Agents: LangGraph, AutoGen, CrewAI; LLM apps: Prompt engineering, text-to-SQL, Azure OpenAI, AWS Bedrock, Claude, LangChain; NLP and conversation: spaCy, NLTK, TextBlob, Dialogflow; Data and backend: Python, C/C++, Java, FastAPI, PostgreSQL, MySQL, MongoDB, DynamoDB, Cosmos DB, GraphQL, stream processing; Retrieval and ranking: Cross-encoders, rerankers, Azure AI Search, LlamaIndex; Classification and calibration: Transformers, fine-tuning, calibration, scikit-learn; Computer vision: YOLO, OpenCV; Cloud and deployment: AWS (Lambda, API Gateway, ECS, EC2), Azure (OpenAI, AI Search, AI Vision, Blob), serverless, Docker." src="assets/capabilities.svg">
+  <img width="100%" alt="At work: a web of the areas I work across, joined where they meet in my work. Agents: LangGraph, AutoGen, CrewAI; LLM apps: Prompt engineering, text-to-SQL, Azure OpenAI, AWS Bedrock, Claude, LangChain; NLP and conversation: spaCy, NLTK, TextBlob, Dialogflow; Data and backend: Python, C/C++, Java, FastAPI, PostgreSQL, MySQL, MongoDB, DynamoDB, Cosmos DB, GraphQL, stream processing; Retrieval and ranking: Cross-encoders, rerankers, Azure AI Search, LlamaIndex; Classification and calibration: Transformers, fine-tuning, calibration, scikit-learn; Computer vision: YOLO, OpenCV; Cloud and deployment: AWS (Lambda, API Gateway, ECS, EC2), Azure (OpenAI, AI Search, AI Vision, Blob), serverless, Docker." src="assets/capabilities.svg">
 </picture>
 </p>
 
-The areas I work across. A thread joins two areas when they meet in the systems I build.
-
-Everything below is what I build on my own time.
-
-## Cartographer
-
-[Cartographer](https://github.com/sohail000/cartographer-reranker) is my open take on a problem I tackle at work, ranking with cross-encoders.
-
-You search for `wireless headphones`. **Which product comes first?**
+I design, build and ship ML and GenAI systems end to end: data, fine-tuning, calibration, agents and cloud deployment.
 
 <p>
 <picture>
@@ -53,9 +43,11 @@ You search for `wireless headphones`. **Which product comes first?**
   <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/cartographer-mobile-light.svg">
   <source media="(max-width: 600px)" srcset="assets/cartographer-mobile.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/cartographer-light.svg">
-  <img width="100%" alt="For wireless headphones, the baseline reranker picks the stand and Cartographer picks the headphones. Add stand and both models pick the stand." src="assets/cartographer.svg">
+  <img width="100%" alt="Cartographer. For wireless headphones, the baseline reranker picks the stand and Cartographer picks the headphones. Add stand and both pick the stand. Thread weight shows how strongly each model prefers each title." src="assets/cartographer.svg">
 </picture>
 </p>
+
+[Cartographer](https://github.com/sohail000/cartographer-reranker) is my fine-tuned product reranker. Thread weight shows how strongly each model prefers each title. On [8,956 held-out Amazon queries](https://huggingface.co/2013khansohail/cartographer-ecommerce-reranker-MiniLM-L6-v2), nDCG@10 rose from 0.7193 to 0.7642.
 
 <details>
 <summary><strong>Why the rankings change</strong></summary>
@@ -108,12 +100,6 @@ Each row shows the first pick before and after adding the **bold** word. The int
 
 </details>
 
-On [8,956 held-out Amazon shopping queries](https://huggingface.co/2013khansohail/cartographer-ecommerce-reranker-MiniLM-L6-v2), nDCG@10 rose from 0.7193 to 0.7642 with the same 22.7 million parameters.
-
-## Loom
-
-[Loom](https://github.com/sohail000/Loom) lets you switch off attention heads in your browser. The web at the top traces all 72 heads as distilgpt2 reads my name.
-
 <p>
 <a href="https://github.com/sohail000/Loom">
 <picture>
@@ -124,16 +110,12 @@ On [8,956 held-out Amazon shopping queries](https://huggingface.co/2013khansohai
   <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/loom-mobile-light.svg">
   <source media="(max-width: 600px)" srcset="assets/loom-mobile.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/loom-light.svg">
-  <img width="100%" alt="Disabling layer 1, head 8 changes the next-token probability for Khan from 0.01014% to 0.00078% after Sohail." src="assets/loom.svg">
+  <img width="100%" alt="Loom. Cutting layer 1, head 8 of distilgpt2 drops the chance of Khan after Sohail from 0.01014% to 0.00078%, and the thread between them thins to match." src="assets/loom.svg">
 </picture>
 </a>
 </p>
 
-Each square shows how much the probability of ` Khan` after `Sohail` changed when I switched off one head. Layer 1, head 8 caused the biggest drop.
-
-## Crawl
-
-In [Crawl](https://github.com/sohail000/Crawl-ML-SelfLearnRace), I gave Spindle a body and let its neural network evolve. By generation 360, it had learned to run with one rear foot in the air.
+[Loom](https://github.com/sohail000/Loom) lets you cut attention heads in your browser. Cutting layer 1, head 8 lowers the chance of *Khan* after *Sohail* by 92%.
 
 <p>
 <a href="https://github.com/sohail000/Crawl-ML-SelfLearnRace">
@@ -145,14 +127,12 @@ In [Crawl](https://github.com/sohail000/Crawl-ML-SelfLearnRace), I gave Spindle 
   <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/crawl-mobile-light.svg">
   <source media="(max-width: 600px)" srcset="assets/crawl-mobile.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/crawl-light.svg">
-  <img width="100%" alt="Spindle’s learned gait in slow motion. The fading emerald lines trace its four feet." src="assets/crawl.svg">
+  <img width="100%" alt="Crawl. Spindle runs with the gait its neural network learned by generation 360. Emerald lines trace its four feet." src="assets/crawl.svg">
 </picture>
 </a>
 </p>
 
-## img2vector
-
-[img2vector](https://github.com/sohail000/img2vector) picks tracing settings for photos, diagrams and line art, then turns pixels into SVG paths. [Get it on PyPI](https://pypi.org/project/img2vector/)
+In [Crawl](https://github.com/sohail000/Crawl-ML-SelfLearnRace), Spindle's neural network evolved for 360 generations until it learned to run. It's the spider walking across my name at the top.
 
 <p>
 <a href="https://github.com/sohail000/img2vector">
@@ -164,12 +144,12 @@ In [Crawl](https://github.com/sohail000/Crawl-ML-SelfLearnRace), I gave Spindle 
   <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/img2vector-mobile-light.svg">
   <source media="(max-width: 600px)" srcset="assets/img2vector-mobile.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/img2vector-light.svg">
-  <img width="100%" alt="An illustration of the S in Sohail as pixels and as a traced SVG outline." src="assets/img2vector.svg">
+  <img width="100%" alt="img2vector. The S of Sohail as pixels, then traced into SVG paths." src="assets/img2vector.svg">
 </picture>
 </a>
 </p>
 
-## Credentials earned
+[img2vector](https://github.com/sohail000/img2vector) picks tracing settings for photos, diagrams and line art, then turns pixels into SVG paths. [Get it on PyPI](https://pypi.org/project/img2vector/)
 
 <p>
 <picture>
@@ -184,4 +164,4 @@ In [Crawl](https://github.com/sohail000/Crawl-ML-SelfLearnRace), I gave Spindle 
 </picture>
 </p>
 
-Verify: [AI-900](https://www.credly.com/badges/ea42d3b4-99f8-4210-bdfd-59b527a2f151/public_url) · [DP-100](https://learn.microsoft.com/en-us/users/khansohail-0979/credentials/cc44598b0bf9dead) · [Google Cloud skill badge](https://www.credly.com/badges/3ab0d536-dd18-4db2-afb3-c9b48c51d426/public_url) · [Claude Code in Action](https://verify.skilljar.com/c/rq4up5qddpdy) · [Claude Certified Architect](https://verify.skilljar.com/c/j9jzxqha5ht4)
+<sub>Verify: [AI-900](https://www.credly.com/badges/ea42d3b4-99f8-4210-bdfd-59b527a2f151/public_url) · [DP-100](https://learn.microsoft.com/en-us/users/khansohail-0979/credentials/cc44598b0bf9dead) · [Google Cloud skill badge](https://www.credly.com/badges/3ab0d536-dd18-4db2-afb3-c9b48c51d426/public_url) · [Claude Code in Action](https://verify.skilljar.com/c/rq4up5qddpdy) · [Claude Certified Architect](https://verify.skilljar.com/c/j9jzxqha5ht4)</sub>
