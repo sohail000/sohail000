@@ -34,14 +34,14 @@ You search for `wireless headphones`. **Which product comes first?**
   <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/cartographer-mobile-light.svg">
   <source media="(max-width: 600px)" srcset="assets/cartographer-mobile.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/cartographer-light.svg">
-  <img width="100%" alt="For wireless headphones, MiniLM picks the stand and Cartographer picks the headphones. Add stand and both models pick the stand." src="assets/cartographer.svg">
+  <img width="100%" alt="For wireless headphones, the baseline reranker picks the stand and Cartographer picks the headphones. Add stand and both models pick the stand." src="assets/cartographer.svg">
 </picture>
 </p>
 
 <details>
 <summary><strong>Why the rankings change</strong></summary>
 
-Cartographer puts the headphones first. The original MiniLM reranker picks the stand, whose title contains the exact search phrase.
+Cartographer puts the headphones first. The baseline, an off-the-shelf open-source reranker, picks the stand, whose title contains the exact search phrase.
 
 Add one word, `stand`, and both models pick **the stand**.
 
@@ -50,7 +50,7 @@ Add one word, `stand`, and both models pick **the stand**.
 <details>
 <summary>Where Cartographer gets it wrong</summary>
 
-Search for `espresso machine` and both models pick the machine. Add `cleaner` and only MiniLM switches to cleaning tablets. Cartographer would sell you another espresso machine.
+Search for `espresso machine` and both models pick the machine. Add `cleaner` and only the baseline switches to cleaning tablets. Cartographer would sell you another espresso machine.
 
 </details>
 
@@ -61,7 +61,7 @@ I chose the intended answers for these hand-written examples. Some queries, like
 
 Each row shows the first pick before and after adding the **bold** word. The intended switch is A → B, from the original item to the one named by the extra word.
 
-| Search | MiniLM | Cartographer |
+| Search | Baseline | Cartographer |
 | --- | :---: | :---: |
 | wireless headphones **stand** | B → B | A → B |
 | kindle paperwhite **case** | A → B | A → B |
@@ -154,59 +154,34 @@ In [Crawl](https://github.com/sohail000/Crawl-ML-SelfLearnRace), I gave Spindle 
 
 I design, build and ship ML and GenAI systems end to end, from preparing data and fine-tuning models to calibrating predictions, building agents and deploying on Azure and AWS.
 
-**Product classification** · I compared MiniLM, DeBERTa, ModernBERT and GTE cross-encoders on product–category pairs. Calibrating the confidence scores cut false positives at the same coverage.
-
 <p>
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/still/classification-mobile-light.svg">
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/still/classification-mobile.svg">
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="assets/still/classification-light.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/still/classification.svg">
-  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/classification-mobile-light.svg">
-  <source media="(max-width: 600px)" srcset="assets/classification-mobile.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/classification-light.svg">
-  <img width="100%" alt="A cross-encoder scores each product and category pair. A threshold on calibrated confidence determines automatic acceptance or human review." src="assets/classification.svg">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/still/capabilities-mobile-light.svg">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/still/capabilities-mobile.svg">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="assets/still/capabilities-light.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/still/capabilities.svg">
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/capabilities-mobile-light.svg">
+  <source media="(max-width: 600px)" srcset="assets/capabilities-mobile.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/capabilities-light.svg">
+  <img width="100%" alt="A web of the areas I work across, joined where they meet in my work. Agents: LangGraph, AutoGen, CrewAI; LLM apps: Prompt engineering, text-to-SQL, Azure OpenAI, AWS Bedrock, Claude, LangChain; NLP and conversation: spaCy, NLTK, TextBlob, Dialogflow; Data and backend: Python, C/C++, Java, FastAPI, PostgreSQL, MySQL, MongoDB, DynamoDB, Cosmos DB, GraphQL, stream processing; Retrieval and ranking: Cross-encoders, rerankers, Azure AI Search, LlamaIndex; Classification and calibration: Transformers, fine-tuning, calibration, scikit-learn; Computer vision: YOLO, OpenCV; Cloud and deployment: AWS (Lambda, API Gateway, ECS, EC2), Azure (OpenAI, AI Search, AI Vision, Blob), serverless, Docker." src="assets/capabilities.svg">
 </picture>
 </p>
 
-**Agents** · I build with AutoGen, LangGraph and CrewAI. My IT ticket triage framework uses LangGraph to route incoming tickets to agents and tools.
+The areas I work across. A thread joins two areas when they meet in the systems I build.
+
+## Credentials earned
 
 <p>
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/still/triage-mobile-light.svg">
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/still/triage-mobile.svg">
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="assets/still/triage-light.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/still/triage.svg">
-  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/triage-mobile-light.svg">
-  <source media="(max-width: 600px)" srcset="assets/triage-mobile.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/triage-light.svg">
-  <img width="100%" alt="A LangGraph router sends a ticket to agents and tools. They resolve it or escalate it for review." src="assets/triage.svg">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/still/credentials-mobile-light.svg">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/still/credentials-mobile.svg">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="assets/still/credentials-light.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/still/credentials.svg">
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/credentials-mobile-light.svg">
+  <source media="(max-width: 600px)" srcset="assets/credentials-mobile.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/credentials-light.svg">
+  <img width="100%" alt="Credentials earned, by year. 2023: Azure AI Fundamentals (AI-900) (Microsoft), AWS Certified Cloud Practitioner (AWS); 2024: Azure Data Scientist Associate (DP-100) (Microsoft), Enterprise Search and Conversation Applications (Google Cloud · skill badge); 2025: GitHub Copilot (GH-300) (Microsoft); 2026: Claude Code in Action (Anthropic · course), Claude Certified Architect – Foundations (Anthropic), Codex Solutions Practitioner (OpenAI)." src="assets/credentials.svg">
 </picture>
 </p>
 
-**Text to SQL** · I use Azure OpenAI and FastAPI to turn questions into SQL and validate the generated queries.
-
-**Computer vision** · I built a real-time traffic detection system with YOLO and OpenCV.
-
-## What I know
-
-<p>
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/skills-mobile-light.svg">
-  <source media="(max-width: 600px)" srcset="assets/skills-mobile.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/skills-light.svg">
-  <img width="100%" alt="GenAI and agents — LangGraph, AutoGen, CrewAI, LangChain, LlamaIndex, prompt engineering, Azure OpenAI, AWS Bedrock, Claude; ML and deep learning — Transformers, cross-encoders and rerankers, fine-tuning, calibration, scikit-learn; NLP and conversational AI — spaCy, NLTK, TextBlob, Dialogflow; Computer vision — YOLO, OpenCV; Cloud — AWS (Lambda, API Gateway, ECS, EC2), Azure (OpenAI, AI Search, AI Vision, Blob), serverless, Docker; Languages, data and backend — Python, C/C++, Java, FastAPI, SQL, PostgreSQL, MySQL, MongoDB, DynamoDB, Cosmos DB, GraphQL, real-time stream processing" src="assets/skills.svg">
-</picture>
-</p>
-
-## Credentials
-
-| Credential | Issuer | Earned |
-| --- | --- | ---: |
-| Codex Solutions Practitioner | OpenAI | 2026 |
-| [Claude Certified Architect – Foundations](https://verify.skilljar.com/c/j9jzxqha5ht4) | Anthropic | 2026 |
-| [Claude Code in Action](https://verify.skilljar.com/c/rq4up5qddpdy) (course) | Anthropic | 2026 |
-| GitHub Copilot (GH-300) | Microsoft | 2025 |
-| [Azure AI Fundamentals (AI-900)](https://www.credly.com/badges/ea42d3b4-99f8-4210-bdfd-59b527a2f151/public_url) | Microsoft | 2023 |
-| [Azure Data Scientist Associate (DP-100)](https://learn.microsoft.com/en-us/users/khansohail-0979/credentials/cc44598b0bf9dead) | Microsoft | 2023 |
-| Certified Cloud Practitioner | AWS | — |
+Verify: [AI-900](https://www.credly.com/badges/ea42d3b4-99f8-4210-bdfd-59b527a2f151/public_url) · [DP-100](https://learn.microsoft.com/en-us/users/khansohail-0979/credentials/cc44598b0bf9dead) · [Google Cloud skill badge](https://www.credly.com/badges/3ab0d536-dd18-4db2-afb3-c9b48c51d426/public_url) · [Claude Code in Action](https://verify.skilljar.com/c/rq4up5qddpdy) · [Claude Certified Architect](https://verify.skilljar.com/c/j9jzxqha5ht4)

@@ -100,7 +100,7 @@ def scorecard(baseline, cartographer):
     print("Each row shows the first pick before and after adding the **bold** word. "
           "The intended switch is A → B, from the original item to the one named by the extra word.")
     print()
-    print("| Search | MiniLM | Cartographer |")
+    print("| Search | Baseline | Cartographer |")
     print("| --- | :---: | :---: |")
     for (term, word, _, _), left, right in zip(CASES, baseline, cartographer, strict=True):
         picks = [" → ".join(pair) for pair in (left, right)]
