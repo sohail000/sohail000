@@ -164,4 +164,4 @@ In [Crawl](https://github.com/sohail000/Crawl-ML-SelfLearnRace), Spindle's neura
 </picture>
 </p>
 
-<sub>Verify: [AI-900](https://www.credly.com/badges/ea42d3b4-99f8-4210-bdfd-59b527a2f151/public_url) · [DP-100](https://learn.microsoft.com/en-us/users/khansohail-0979/credentials/cc44598b0bf9dead) · [Google Cloud skill badge](https://www.credly.com/badges/3ab0d536-dd18-4db2-afb3-c9b48c51d426/public_url) · [Claude Code in Action](https://verify.skilljar.com/c/rq4up5qddpdy) · [Claude Certified Architect](https://verify.skilljar.com/c/j9jzxqha5ht4)</sub>
+<sub>verify: [AI-900](https://www.credly.com/badges/ea42d3b4-99f8-4210-bdfd-59b527a2f151/public_url) · [DP-100](https://learn.microsoft.com/en-us/users/khansohail-0979/credentials/cc44598b0bf9dead) · [Google Cloud skill badge](https://www.credly.com/badges/3ab0d536-dd18-4db2-afb3-c9b48c51d426/public_url) · [Claude Code in Action](https://verify.skilljar.com/c/rq4up5qddpdy) · [Claude Certified Architect](https://verify.skilljar.com/c/j9jzxqha5ht4)</sub>
